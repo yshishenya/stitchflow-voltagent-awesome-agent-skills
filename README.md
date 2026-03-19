@@ -235,6 +235,7 @@ Agent Skills for the Stitch MCP server, compatible with Claude Code, Gemini CLI,
 - **[google-labs-code/remotion](https://github.com/google-labs-code/stitch-skills/tree/main/skills/remotion)** - Generate walkthrough videos from Stitch app designs
 - **[google-labs-code/shadcn-ui](https://github.com/google-labs-code/stitch-skills/tree/main/skills/shadcn-ui)** - Build UI components with shadcn/ui
 - **[google-labs-code/stitch-loop](https://github.com/google-labs-code/stitch-skills/tree/main/skills/stitch-loop)** - Iterative design-to-code feedback loop
+- **[yshishenya/stitchflow](https://github.com/yshishenya/stitchflow)** - Cross-agent Stitch UI design bundle for briefs, variants, HTML, and screenshots
 
 </details>
 
